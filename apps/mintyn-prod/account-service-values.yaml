@@ -4,7 +4,7 @@ namespace: production
 values: |-
   fullnameOverride: account-service
   image: 
-    repository: mintfintech/mint-account-service:app-260
+    repository: mintfintech/mint-account-service:app-261
   namespace: production
   containerPort: 8091
   autoscaling:
