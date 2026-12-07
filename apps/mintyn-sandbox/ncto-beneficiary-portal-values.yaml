@@ -4,7 +4,7 @@
 #values: |-
 #  fullnameOverride: ncto-beneficiary-portal
 #  image:
-#    repository: mintfintech/ncto-beneficiary-portal:app-14
+#    repository: mintfintech/ncto-beneficiary-portal:app-18
 #  namespace: sandbox
 #  containerPort: 3000
 #  autoscaling:
