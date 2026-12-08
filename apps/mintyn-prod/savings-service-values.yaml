@@ -4,7 +4,7 @@ namespace: production
 values: |-
   fullnameOverride: savings-service
   image: 
-    repository: mintfintech/mint-savings-service:prod-app-117
+    repository: mintfintech/mint-savings-service:prod-app-118
   namespace: production
   containerPort: 8096
   autoscaling:
