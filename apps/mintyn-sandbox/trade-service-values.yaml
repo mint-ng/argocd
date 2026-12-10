@@ -35,6 +35,9 @@ values: |-
     periodSeconds: 10
     initialDelaySeconds: 60
     timeoutSeconds: 10
+  envFrom:
+    - secretRef:
+        name: rsa-key
   env:
     - name: TRADE_SERVICE_SERVICE_HOST
       value: http://trade-service
