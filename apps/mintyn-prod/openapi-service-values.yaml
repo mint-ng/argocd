@@ -36,6 +36,8 @@ values: |-
   envFrom:
     - secretRef:
         name: openapi-service
+    - secretRef:
+        name: rsa-key
   env:
     - name: OPENAPI_SERVICE_SERVICE_HOST
       value: http://openapi-service
