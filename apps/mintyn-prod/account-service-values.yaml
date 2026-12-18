@@ -58,6 +58,21 @@ values: |-
         configMapKeyRef:
           name: configs
           key: TOKEN_CLIENT_SECRET
+    - name: HYPERVERGE_APP_ID
+      valueFrom:
+        configMapKeyRef:
+          name: configs
+          key: HYPERVERGE_APP_ID
+    - name: HYPERVERGE_APP_KEY
+      valueFrom:
+        configMapKeyRef:
+          name: configs
+          key: HYPERVERGE_APP_KEY
+    - name: HYPERVERGE_WORKFLOW_ID
+      valueFrom:
+        configMapKeyRef:
+          name: configs
+          key: HYPERVERGE_WORKFLOW_ID
   volumeMounts:
     - name: config
       mountPath: "/config"
